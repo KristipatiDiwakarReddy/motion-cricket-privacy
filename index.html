@@ -3,74 +3,107 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy - Motion Cricket for Android TV</title>
-<meta name="description" content="Privacy policy for Motion Cricket for Android TV by AIO TECH.">
+<title>Motion Cricket for Android TV: your phone is the bat</title>
+<meta name="description" content="Swing your phone like a cricket bat and play on your Android TV. Free on Google Play, by AIO TECH.">
+<link rel="icon" href="img/icon.png">
+<meta property="og:title" content="Motion Cricket for Android TV">
+<meta property="og:description" content="Swing your phone like a cricket bat and play on your Android TV.">
+<meta property="og:image" content="img/feature.jpg">
 <style>
-  :root { color-scheme: light dark; --bg: #ffffff; --text: #1c2430; --muted: #5a6675; --line: #dde3ea; --accent: #0b6bcb; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #11161d; --text: #e6ebf1; --muted: #9aa7b6; --line: #2a3340; --accent: #6db3f5; }
-  }
+  :root { --navy: #0D223A; --card: #163252; --line: #24405F; --yellow: #FFD600; --green: #8CF0A0; --muted: #BECDDC; --text: #FFFFFF; }
   * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
-  main { max-width: 720px; margin: 0 auto; padding: 48px 20px 64px; }
-  h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 8px; }
-  h2 { font-size: 1.2rem; margin: 36px 0 8px; }
-  p, ul { margin: 0 0 14px; }
-  li { margin-bottom: 8px; }
-  a { color: var(--accent); }
-  .meta { color: var(--muted); margin-bottom: 28px; padding-bottom: 20px; border-bottom: 1px solid var(--line); }
+  body { margin: 0; background: var(--navy); color: var(--text); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+  a { color: var(--yellow); }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+  header { display: flex; align-items: center; gap: 12px; padding: 20px 0; }
+  header img { width: 40px; height: 40px; border-radius: 10px; }
+  header strong { font-size: 1.05rem; }
+  header nav { margin-left: auto; display: flex; gap: 18px; font-size: 0.95rem; }
+  header nav a { color: var(--muted); text-decoration: none; }
+  header nav a:hover { color: var(--text); }
+  .hero { display: grid; grid-template-columns: 1.1fr 1fr; gap: 36px; align-items: center; padding: 36px 0 56px; }
+  .hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.1; margin: 0 0 16px; letter-spacing: -0.02em; }
+  .hero h1 span { color: var(--yellow); }
+  .hero p { color: var(--muted); font-size: 1.15rem; margin: 0 0 24px; }
+  .hero img { width: 100%; height: auto; border-radius: 16px; display: block; box-shadow: 0 20px 50px rgba(0,0,0,.35); }
+  .btn { display: inline-block; background: var(--yellow); color: #14201A; font-weight: 700; text-decoration: none; padding: 14px 22px; border-radius: 12px; }
+  .btn:focus-visible, a:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
+  .note { display: block; color: var(--muted); font-size: 0.9rem; margin-top: 10px; }
+  h2 { font-size: 1.5rem; margin: 0 0 18px; }
+  section { padding: 40px 0; border-top: 1px solid var(--line); }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .card { background: var(--card); border-radius: 14px; padding: 20px; }
+  .card b { display: block; font-size: 1.05rem; margin-bottom: 6px; }
+  .card p { margin: 0; color: var(--muted); }
+  .step { color: var(--yellow); font-weight: 700; font-size: 0.85rem; letter-spacing: 0.08em; }
+  ul.ticks { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 32px; }
+  ul.ticks li { padding-left: 26px; position: relative; margin-bottom: 10px; break-inside: avoid; }
+  ul.ticks li::before { content: "✓"; position: absolute; left: 0; color: var(--green); font-weight: 700; }
+  footer { border-top: 1px solid var(--line); padding: 28px 0 48px; color: var(--muted); font-size: 0.92rem; }
+  footer a { color: var(--muted); }
+  @media (max-width: 760px) {
+    .hero { grid-template-columns: 1fr; padding-top: 12px; }
+    .grid { grid-template-columns: 1fr; }
+    ul.ticks { columns: 1; }
+    header nav a.hide-sm { display: none; }
+  }
 </style>
 </head>
 <body>
-<main>
-  <h1>Privacy Policy for Motion Cricket for Android TV</h1>
-  <p class="meta">Developer: AIO TECH<br>Effective date: 5 December 2026 (version 1.3.0 of the app)</p>
-  <p>Motion Cricket for Android TV ("the app") turns your phone into a motion-controlled cricket bat for a game on your Android TV.</p>
+<div class="wrap">
+  <header>
+    <img src="img/icon.png" alt="">
+    <strong>Motion Cricket</strong>
+    <nav>
+      <a class="hide-sm" href="#how">How it works</a>
+      <a class="hide-sm" href="#features">Features</a>
+      <a href="privacy/">Privacy</a>
+    </nav>
+  </header>
 
-  <h2>Summary</h2>
-  <ul>
-    <li>The game itself runs on your own devices: swings and player names go from your phone to your TV over your local network and nowhere else.</li>
-    <li>The phone app shows ads from Google AdMob, unless you have Motion Cricket Pro. Where the law requires it, the app asks for your consent first.</li>
-    <li>The phone app sends a few usage events to Google Analytics for Firebase so we can improve it. They never include your name or player names.</li>
-    <li>Purchases of Motion Cricket Pro are handled by Google Play. We never see your payment details.</li>
-    <li>The app has no accounts and we do not sell your information.</li>
-  </ul>
+  <main>
+    <div class="hero">
+      <div>
+        <h1>Your phone is the <span>bat</span>. Your TV is the stadium.</h1>
+        <p>Swing your phone like a real cricket bat and your batter swings on your Android TV. Timing, power and direction all count.</p>
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.aiotech.motioncricket">Get it on Google Play</a>
+        <span class="note">Free. Install the same app on your phone and your Android TV.</span>
+      </div>
+      <img src="img/feature.jpg" alt="Motion Cricket: a batter in a floodlit stadium on a TV, with a phone held like a bat" width="1024" height="500">
+    </div>
 
-  <h2>Information processed by Google services</h2>
-  <p>The app uses these Google services, which process data as our service providers under their own terms:</p>
-  <p><strong>Google AdMob (ads, phone app only).</strong> To show ads, measure them and prevent fraud, AdMob collects the Advertising ID of your device, your IP address (used to estimate your general location), device and app information (such as model, operating system and app version) and how you interact with ads. If you are in the European Economic Area, the UK or Switzerland, or in a US state with a privacy law that requires it, the app shows Google's consent form before any ads are requested, and you can change your choice at any time in the app under Settings, then Privacy choices. Ads are limited to content suitable for general audiences. You can reset or delete your Advertising ID in your phone's settings. How Google uses this data: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></p>
-  <p><strong>Google Analytics for Firebase (phone app only).</strong> The app sends a small set of usage events, such as tutorial steps completed, connecting to a TV, innings breaks, ads shown and visits to the Pro screen, together with an app instance ID and device and app information. This tells us which parts of the app work and which need fixing. Events never include your name, player names or swing data. Analytics data is kept for up to 14 months.</p>
-  <p><strong>Google Firebase Remote Config (phone and TV apps).</strong> When the app opens, it asks Firebase for its settings, such as whether an update is required and which features are switched on. This uses a random identifier for this installation of the app (a Firebase installation ID) and basic app details such as the app version.</p>
-  <p><strong>Google Play Billing (phone app only).</strong> If you buy Motion Cricket Pro, Google Play processes the payment. The app receives only the purchase status (for example, that Pro is active) so it can remove ads and unlock Pro features on your phone and TV. We do not receive your card or payment details. Manage or cancel subscriptions in Google Play.</p>
-  <p>Google's privacy policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>. How Google uses information from apps that use its services: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></p>
+    <section id="how">
+      <h2>How it works</h2>
+      <div class="grid">
+        <div class="card"><span class="step">STEP 1</span><b>Install on both</b><p>Get Motion Cricket from Google Play on your phone and on your Android TV.</p></div>
+        <div class="card"><span class="step">STEP 2</span><b>Connect</b><p>Same Wi-Fi, or no Wi-Fi at all: the TV can join your phone's hotspot. Tap Connect to TV and it finds your TV by itself.</p></div>
+        <div class="card"><span class="step">STEP 3</span><b>Bat</b><p>Hold the phone like a bat and swing when the ball arrives. Swing up through it to go for six, or hold still to block.</p></div>
+      </div>
+    </section>
 
-  <h2>Information that stays on your devices</h2>
-  <ul>
-    <li><strong>Motion sensors (phone):</strong> the gyroscope, accelerometer and orientation sensors detect your swings and how you hold the phone. These readings are used only while you are batting, in the tutorial or in Practice Nets, and are not stored or uploaded.</li>
-    <li><strong>Local network:</strong> when you tap Connect to TV, your phone sends swing data, volume button presses and, for two-player matches, the player names directly to the app on your own TV, over your Wi-Fi or your phone's hotspot. This data stays on your network and is used only to play the game.</li>
-    <li><strong>Player names:</strong> names you enter for two-player matches are saved only on your phone, so they are filled in next time, and are shown on your TV's scoreboard. They are never uploaded.</li>
-    <li><strong>Settings:</strong> preferences such as swing sensitivity, your best Practice Nets score and whether you have Pro are stored only on your device. Uninstalling the app removes them.</li>
-  </ul>
+    <section id="features">
+      <h2>Features</h2>
+      <ul class="ticks">
+        <li>2, 5 or 10 over matches</li>
+        <li>Play the computer, or two players with your names on the scoreboard</li>
+        <li>Fast and spin bowlers, bouncers, catches, edges and bowled</li>
+        <li>Right and left-handed batters</li>
+        <li>Volume buttons move your batter; play with the phone locked</li>
+        <li>Practice Nets on the phone when there's no TV nearby</li>
+        <li>A one-minute tutorial for your first match</li>
+        <li>Motion Cricket Pro: no ads and 10-over matches</li>
+      </ul>
+    </section>
 
-  <h2>Permissions</h2>
-  <p>The internet and network permissions are used for the local connection between your phone and TV and for the Google services above. The Advertising ID permission is used by AdMob as described above. The foreground service and notification permissions keep the bat connected while your phone is locked, show a notification with a Stop button while it is active, and remind you on the lock screen when the TV is waiting for you between innings.</p>
+    <section>
+      <h2>Play safely</h2>
+      <p style="color: var(--muted); margin: 0">Hold your phone firmly and keep clear of people, furniture and your TV when you swing.</p>
+    </section>
+  </main>
 
-  <h2>Children</h2>
-  <p>The app is not directed at children under 13, and we do not knowingly collect personal information from children under 13.</p>
-
-  <h2>Your choices and deleting data</h2>
-  <ul>
-    <li>Change your ads consent at any time in Settings, then Privacy choices (shown where the law requires it).</li>
-    <li>Reset or delete your Advertising ID in your phone's settings, or turn off ads personalisation there.</li>
-    <li>Buy Motion Cricket Pro to turn off ads.</li>
-    <li>To ask us to delete Analytics data linked to your app instance, email dev.aiotech@gmail.com. Uninstalling the app stops all collection.</li>
-  </ul>
-
-  <h2>Changes to this policy</h2>
-  <p>If this policy changes, we will update this page and its effective date.</p>
-
-  <h2>Contact</h2>
-  <p>Questions about this policy: AIO TECH, dev.aiotech@gmail.com</p>
-</main>
+  <footer>
+    © 2026 AIO TECH · <a href="privacy/">Privacy policy</a> · <a href="mailto:dev.aiotech@gmail.com">dev.aiotech@gmail.com</a>
+  </footer>
+</div>
 </body>
 </html>
